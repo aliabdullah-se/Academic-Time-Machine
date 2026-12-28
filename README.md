@@ -1,10 +1,19 @@
-NUCES AI Hub: https://nucesai.vercel.app/
+# Academic Time Machine
 
-## Repository: Academic Time Machine
+[NUCES AI Hub](https://nucesai.vercel.app/)
 
-Welcome to the **Academic Time Machine** repository. Whether you're a current student or an alumnus looking to brush up on your knowledge, we hope, you find this repository useful.
+Browse FAST-NUCES course materials by subject. Check the course code, semester, and instructor on each handout because different offerings can use different syllabi.
 
----
+## Find material
+
+| Goal | Starting point |
+| --- | --- |
+| Understand degree requirements | [BS Computer Science program details](----%20Books%20%26%20Notes%20----/BS%28CS%29%20-%20Program%20Details.pdf) |
+| Compare course coverage | [Course outlines](----%20Course%20Outlines%20----/) |
+| Find longer reading | [Books and notes](----%20Books%20%26%20Notes%20----/) |
+| Browse a subject | [Computer Networks](Computer%20Networks/) · [Advanced Programming](Advanced%20Programming/) · [Artificial Intelligence](Artificial%20Intelligence/) |
+
+For one document, open its file page and download the raw file. The full archive spans many courses.
 
 ## Contribute to the Repository
 
