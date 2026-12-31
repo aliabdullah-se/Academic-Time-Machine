@@ -53,3 +53,22 @@ __pycache__/
 *.log
 /Computer Networks Lab/**/*.out
 /OS Lab/**/*.out
+
+# Extensionless binaries written beside these C lab sources
+/Computer Networks Lab/Labs/Fall 2018/Section B/Lab 4/UDP_Socket_Programming_Sample/Client
+/Computer Networks Lab/Labs/Fall 2018/Section B/Lab 4/UDP_Socket_Programming_Sample/Server
+/Computer Networks Lab/Labs/Fall 2018/Section C/Lab 3/Submissions/L154102/Q1/client
+/Computer Networks Lab/Labs/Fall 2018/Section C/Lab 3/Submissions/L154102/Q1/server
+/Computer Networks Lab/Labs/Fall 2018/Section C/Lab 3/Submissions/L154102/Q2/client
+/Computer Networks Lab/Labs/Fall 2018/Section C/Lab 3/Submissions/L154102/Q2/server
+/Computer Networks Lab/Labs/Fall 2018/Section C/Lab 4/Submission/15L-4102/client
+/Computer Networks Lab/Labs/Fall 2018/Section C/Lab 4/Submission/15L-4102/server
+/Computer Networks Lab/Labs/Fall 2018/Section C/Lab 4/UDP_Socket_Programming_Sample/Client
+/Computer Networks Lab/Labs/Fall 2018/Section C/Lab 4/UDP_Socket_Programming_Sample/Server
+/Computer Networks Lab/Labs/Fall 2018/Section E/Lab 4/UDP_Socket_Programming_Sample/Client
+/Computer Networks Lab/Labs/Fall 2018/Section E/Lab 4/UDP_Socket_Programming_Sample/Server
+/OS Lab/Labs/2021/Lab6 - Threads/Q1/Q1
+/OS Lab/Labs/2021/Lab6 - Threads/Q2/Q2
+/OS Lab/Labs/2021/Lab8 - Semaphores/Q1/main
+/OS Lab/Labs/2021/Lab8 - Semaphores/Q2/main
+/OS Lab/Labs/2021/lab11 - memMaps/Q1/main
